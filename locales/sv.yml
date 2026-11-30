@@ -5,3 +5,19 @@
 # https://translate.discourse.org/
 
 sv:
+  theme_metadata:
+    description: Visa en vågrät remsa med utvalda ämnen ovanför en kategori
+    settings:
+      featured_category: Kategorin som innehåller utvalda ämnen. Ange 0 för att använda alla kategorier. ”Scope to category” åsidosätter den här inställningen.
+      featured_tags: Ange taggarna för de utvalda ämnena. De måste vara offentligt synliga.
+      topic_source: Vilken algoritm ska användas för att välja ämnen?
+      top_period: Tidsperioden som används när ”topic_source” är inställd på ”top”
+      randomize_topics: Ska urvalet och ordningen på ämnena slumpas?
+      maximum_topic_count: Högsta antal ämnen som visas
+      display_when_unfiltered: Ska remsan visas på sidan med senaste ämnen utan filter?
+      display_on_categories: Ska remsan visas på kategorisidor?
+      display_categories: Visa remsan på dessa kategorisidor. Lämna tomt för alla kategorier
+      scope_to_category: Ska ämnena filtreras efter kategorin som visas?
+      display_mobile: Ska remsan visas på mobila enheter?
+  preference_header: Banderoll med utvalda ämnen
+  preference_description: Visa banderollen med utvalda ämnen på den här enheten
